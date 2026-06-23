@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AHASA CRM \u0026 ERP",
+  "description": "An enterprise-level Next-Gen Student Visa CRM \u0026 ERP Consultancy platform featuring lead automation, Kanban tracking, program search, and financial advisors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
